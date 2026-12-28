@@ -41,12 +41,7 @@ Tech stack
   <a href="https://www.raspberrypi.com/"><img src="https://img.shields.io/badge/Raspberry%20Pi-101E32?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=ff8999" alt="Raspberry Pi" title="Raspberry Pi" /></a>
   <a href="https://neovim.io/"><img src="https://img.shields.io/badge/Neovim-101E32?style=for-the-badge&amp;logo=neovim&amp;logoColor=8be0a2" alt="Neovim" title="Neovim" /></a>
   <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-101E32?style=for-the-badge" alt="VS Code" title="VS Code" /></a>
-</p><details>
-  <summary><strong>GitHub stats</strong> · Activity, languages and streaks</summary>  <p align="center">
-    <a href="https://github.com/AlexanderBazarov"><img src="https://github-readme-stats.vercel.app/api?username=AlexanderBazarov&amp;bg_color=0D192C&amp;border_color=2C4059&amp;border_radius=12&amp;title_color=79F5D5&amp;text_color=D8E8F6&amp;icon_color=77CFFF&amp;disable_animations=true&amp;custom_title=GitHub%20overview&amp;hide_rank=true&amp;show_icons=true&amp;card_width=383" width="383" alt="Public GitHub activity" /></a>
-    <a href="https://github.com/AlexanderBazarov?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexanderBazarov&amp;bg_color=0D192C&amp;border_color=2C4059&amp;border_radius=12&amp;title_color=79F5D5&amp;text_color=D8E8F6&amp;icon_color=77CFFF&amp;disable_animations=true&amp;custom_title=Most%20used%20languages&amp;layout=compact&amp;langs_count=8&amp;card_width=383" width="383" alt="Most used languages in my public repositories" /></a>
-  </p>
-  <p align="center">
-    <a href="https://github.com/AlexanderBazarov?tab=overview"><img src="https://streak-stats.demolab.com/?user=AlexanderBazarov&amp;background=0D192C&amp;border=2C4059&amp;border_radius=12&amp;stroke=2C4059&amp;ring=73F4D4&amp;fire=77CFFF&amp;currStreakNum=F4FAFF&amp;sideNums=F4FAFF&amp;currStreakLabel=73F4D4&amp;sideLabels=D8E8F6&amp;dates=9BB9D4&amp;timezone=Asia%2FNovosibirsk&amp;disable_animations=true&amp;card_width=640" width="640" alt="Total contributions, current streak and longest streak" /></a>
-  </p>
-</details>
+</p>
+
+<a href="https://github.com/AlexanderBazarov?tab=overview"><img src="https://streak-stats.demolab.com/?user=AlexanderBazarov&amp;background=0D192C&amp;border=2C4059&amp;border_radius=12&amp;stroke=2C4059&amp;ring=73F4D4&amp;fire=77CFFF&amp;currStreakNum=F4FAFF&amp;sideNums=F4FAFF&amp;currStreakLabel=73F4D4&amp;sideLabels=D8E8F6&amp;dates=9BB9D4&amp;timezone=Asia%2FNovosibirsk&amp;disable_animations=true&amp;card_width=640" width="640" alt="Total contributions, current streak and longest streak" /></a>
+
